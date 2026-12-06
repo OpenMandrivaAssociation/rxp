@@ -21,7 +21,7 @@ and the Festival speech synthesis system.
 
 %prep
 %setup
-%patch
+%patch 0
 
 %build
 export CFLAGS=$RPM_OPT_FLAGS
