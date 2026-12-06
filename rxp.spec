@@ -1,7 +1,7 @@
 %define name	rxp
 %define version	1.4.8
 %define rel	6
-%define release	%mkrel %{rel}
+%define release	%{rel}
 
 Name:		%{name}
 Version:	%{version}
